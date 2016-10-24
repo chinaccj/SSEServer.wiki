@@ -1,4 +1,5 @@
-Welcome to the SSEServer wiki!
+Welcome to the SSEServer wiki!  
+Server-Sent Events/sse servlet 
 
 介绍：
 使用servlet3.0 实现的sse 简单服务。麻雀虽小，五脏具全。
